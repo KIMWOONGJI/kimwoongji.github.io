@@ -26,7 +26,7 @@ Commercial impedance-tube systems, especially four-microphone tubes for transmis
               width="1728"
               height="972"
               loading="eager"
-              alt="The tubebench app in simulation mode. Instrument, excitation and measurement controls occupy the left sidebar. The Tube setup tab on the right shows the TIT v3.1 section and geometry, with messages below."
+              alt="The tubebench app in simulation mode. Instrument, excitation and measurement controls occupy the left sidebar. The Tube setup tab on the right shows a cutaway of the transfer impedance tube, with its dimensions and the message log below."
               class="img-fluid rounded z-depth-1"
             >
           </a>
@@ -34,7 +34,7 @@ Commercial impedance-tube systems, especially four-microphone tubes for transmis
     </div>
 </div>
 <div class="caption">
-    The {% include brand_mark.liquid name="tubebench" %}tubebench window in simulation mode, with instrument and measurement settings on the left and the TIT v3.1 tube on the right.
+    The {% include brand_mark.liquid name="tubebench" %}tubebench window in simulation mode, with instrument and measurement settings on the left and the transfer impedance tube on the right.
 </div>
 
 <div class="table-responsive">
@@ -55,9 +55,9 @@ Commercial impedance-tube systems, especially four-microphone tubes for transmis
 <h4><strong>Measurement chain</strong></h4>
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/project/tubebench/measurement-chain.svg" avoid_scaling=true cache_bust=true title="TIT v3.1 measurement chain" alt="tubebench controls the generator and receives four synchronized LAN-XI channels. The four microphones connect through a cable bundle around the specimen in the transfer impedance tube. Claude Code or Codex can write MATLAB drivers with the add-instrument skill." class="img-fluid only-light" %}
-        {% include figure.liquid loading="eager" path="assets/img/project/tubebench/measurement-chain-dark.svg" avoid_scaling=true cache_bust=true title="TIT v3.1 measurement chain" alt="tubebench controls the generator and receives four synchronized LAN-XI channels. The four microphones connect through a cable bundle around the specimen in the transfer impedance tube. Claude Code or Codex can write MATLAB drivers with the add-instrument skill." class="img-fluid only-dark" %}
+    <div class="col-md-10 col-lg-9 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/project/tubebench/measurement-chain.svg" avoid_scaling=true cache_bust=true title="Transfer impedance tube measurement chain" alt="tubebench controls the generator and receives four synchronized LAN-XI channels. The four microphones connect through a cable bundle around the specimen in the transfer impedance tube. Claude Code or Codex can write MATLAB drivers with the add-instrument skill." class="img-fluid only-light" %}
+        {% include figure.liquid loading="eager" path="assets/img/project/tubebench/measurement-chain-dark.svg" avoid_scaling=true cache_bust=true title="Transfer impedance tube measurement chain" alt="tubebench controls the generator and receives four synchronized LAN-XI channels. The four microphones connect through a cable bundle around the specimen in the transfer impedance tube. Claude Code or Codex can write MATLAB drivers with the add-instrument skill." class="img-fluid only-dark" %}
     </div>
 </div>
 <div class="caption">
@@ -91,20 +91,20 @@ From the repository, run `/add-instrument` in Claude Code or `$add-instrument` i
 <h4><strong>Switching calibration and validity</strong></h4>
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-11 mt-3 mt-md-0">
+    <div class="col-md-10 col-lg-9 mt-3 mt-md-0">
         <video
-          width="1280" height="720" class="img-fluid rounded z-depth-1" controls loop muted playsinline preload="none"
-          aria-label="TIT v3.1 simulation of the microphone exchange and return"
+          width="1280" height="720" class="img-fluid d-block mx-auto" controls loop muted playsinline preload="none"
+          aria-label="Switching calibration of the transfer impedance tube, showing M2, M3 and M4 taking turns with the reference microphone M1, followed by the empty-tube check"
           poster="{{ 'assets/img/project/tubebench/switching-calibration-poster.webp' | relative_url | bust_file_cache }}"
           src="{{ 'assets/img/project/tubebench/switching-calibration.mp4' | relative_url | bust_file_cache }}"
         ></video>
     </div>
 </div>
 <div class="caption">
-    Switching calibration on the TIT v3.1. The yellow rings mark the two calibration ports. Each coloured microphone travels with its holder along the dashed path.
+    Switching calibration of the transfer impedance tube. M2, M3 and M4 each swap ports with the reference microphone, M1. All four then return to their measurement positions for the empty-tube check before the specimen is reinstalled.
 </div>
 
-The software measures gain and phase mismatch by swapping each microphone with the reference between the same two ports. An automatic empty-tube check verifies the calibration. Every frequency line then gets a verdict, and lines that the geometry, calibration, signal quality or termination cannot support are masked, with the reason shown.
+For each pair, a sweep in each microphone arrangement separates the gain and phase mismatch between channels from the pressure difference between ports. The software checks the corrected response against the expected transmission through the empty tube. Every frequency line then gets a verdict, and lines that the geometry, calibration, signal quality or termination cannot support are masked, with the reason shown.
 
 <hr>
 
@@ -164,7 +164,7 @@ $$
 $$
 \mathrm{TL} = 20\log_{10}\left\lvert \frac{T_{11} + T_{12}/Z_c + Z_c T_{21} + T_{22}}{2} \right\rvert
 $$
-<p>The usable band follows from the geometry, with the microphone spacing between 1&nbsp;% and 40&nbsp;% of a wavelength: 118&nbsp;Hz to about 4.7&nbsp;kHz for the tube used in the verification experiment (29&nbsp;mm bore and spacing). The TIT v3.1 shown above has a 29&nbsp;mm bore and 20&nbsp;mm spacing within each microphone pair.</p>
+<p>The usable band follows from the geometry, with the microphone spacing between 1&nbsp;% and 40&nbsp;% of a wavelength: 118&nbsp;Hz to about 4.7&nbsp;kHz for the tube used in the verification experiment (29&nbsp;mm bore and spacing). The transfer impedance tube shown above has a 29&nbsp;mm bore and 20&nbsp;mm spacing within each microphone pair.</p>
 </div>
 
 <hr>
