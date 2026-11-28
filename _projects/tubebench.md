@@ -94,14 +94,14 @@ From the repository, run `/add-instrument` in Claude Code or `$add-instrument` i
     <div class="col-md-10 col-lg-9 mt-3 mt-md-0">
         <video
           width="1280" height="720" class="img-fluid d-block mx-auto" controls loop muted playsinline preload="none"
-          aria-label="Switching calibration of the transfer impedance tube, showing M2, M3 and M4 taking turns with the reference microphone M1, followed by the empty-tube check"
+          aria-label="Microphone switching sequence on the transfer impedance tube, from the first microphone pair to the empty-tube check and specimen installation"
           poster="{{ 'assets/img/project/tubebench/switching-calibration-poster.webp' | relative_url | bust_file_cache }}"
           src="{{ 'assets/img/project/tubebench/switching-calibration.mp4' | relative_url | bust_file_cache }}"
         ></video>
     </div>
 </div>
 <div class="caption">
-    Switching calibration of the transfer impedance tube. M2, M3 and M4 each swap ports with the reference microphone, M1. All four then return to their measurement positions for the empty-tube check before the specimen is reinstalled.
+    Switching calibration of the transfer impedance tube. M2, M3 and M4 each swap ports with the reference microphone (M1), then all four return to their positions for the empty-tube check.
 </div>
 
 For each pair, a sweep in each microphone arrangement separates the gain and phase mismatch between channels from the pressure difference between ports. The software checks the corrected response against the expected transmission through the empty tube. Every frequency line then gets a verdict, and lines that the geometry, calibration, signal quality or termination cannot support are masked, with the reason shown.
