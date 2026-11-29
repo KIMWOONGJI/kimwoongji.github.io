@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="730" height="403" viewBox="0 0 730 403" role="img" aria-labelledby="title desc">
-  <title id="title">TIT v3.1 measurement chain</title>
+  <title id="title">Transfer impedance tube measurement chain</title>
   <desc id="desc">Claude Code or Codex can help write MATLAB instrument drivers with the add-instrument skill. During measurement, tubebench drives the generator over SCPI and receives synchronized data from the HBK LAN-XI. Four microphone cables share a sleeve and fan out to four separate inputs.</desc>
   <defs>
     <marker id="drive" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="m0 0 8 4-8 4z" fill="#e0e8ed"/></marker>
