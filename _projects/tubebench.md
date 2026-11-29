@@ -93,7 +93,7 @@ From the repository, run `/add-instrument` in Claude Code or `$add-instrument` i
 <div class="row justify-content-sm-center">
     <div class="col-md-10 col-lg-9 mt-3 mt-md-0">
         <video
-          width="1280" height="720" class="img-fluid d-block mx-auto" controls loop muted playsinline preload="none"
+          width="1280" height="720" class="img-fluid d-block mx-auto" controls autoplay loop muted playsinline
           aria-label="Simulated microphone switching with 20 mm spacing, followed by measured gain and phase from a lab tube with 29 mm spacing. Blue lines mark the M1 reference at zero decibels and zero degrees."
           poster="{{ 'assets/img/project/tubebench/switching-calibration-poster.webp' | relative_url | bust_file_cache }}"
           src="{{ 'assets/img/project/tubebench/switching-calibration.mp4' | relative_url | bust_file_cache }}"
