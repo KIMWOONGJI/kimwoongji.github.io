@@ -26,7 +26,7 @@ Commercial impedance-tube systems, especially four-microphone tubes for transmis
               width="1728"
               height="972"
               loading="eager"
-              alt="The tubebench app in simulation mode. Instrument, excitation and measurement controls occupy the left sidebar. The Tube setup tab on the right shows a cutaway of the transfer impedance tube, with its dimensions and the message log below."
+              alt="The tubebench window with instrument controls on the left. On the right, a cutaway shows the empty through coupler between microphone pairs M1–M2 and M3–M4."
               class="img-fluid rounded z-depth-1"
             >
           </a>
