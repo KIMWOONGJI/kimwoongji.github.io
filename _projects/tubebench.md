@@ -164,7 +164,7 @@ $$
 $$
 \mathrm{TL} = 20\log_{10}\left\lvert \frac{T_{11} + T_{12}/Z_c + Z_c T_{21} + T_{22}}{2} \right\rvert
 $$
-<p>The usable band follows from the geometry, with the microphone spacing between 1&nbsp;% and 40&nbsp;% of a wavelength: 118&nbsp;Hz to about 4.7&nbsp;kHz for the tube used in the verification experiment (29&nbsp;mm bore and spacing). The transfer impedance tube shown above has a 29&nbsp;mm bore and 20&nbsp;mm spacing within each microphone pair.</p>
+<p>The usable band follows from the geometry, with the microphone spacing between 1&nbsp;% and 40&nbsp;% of a wavelength: 118&nbsp;Hz to about 4.7&nbsp;kHz for the tube used in the verification experiment (29&nbsp;mm bore and spacing). In the setup shown above, the empty through coupler is 30&nbsp;mm long and the bore is 29&nbsp;mm. The microphones sit 58.2 and 78.2&nbsp;mm from each coupler shoulder, giving 20&nbsp;mm spacing within each pair.</p>
 </div>
 
 <hr>
